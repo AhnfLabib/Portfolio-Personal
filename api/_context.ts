@@ -38,7 +38,7 @@ function buildFacts(): string {
     `About:\n${about.paragraphs.join("\n")}`,
     `Core stack: ${about.stack.join(", ")}.`,
     `Experience:\n${timeline(experience)}`,
-    `Projects:\n${projects.map((p) => `- ${p.name} (${p.tech.join(", ")}): ${p.description} Code: ${p.github}`).join("\n")}`,
+    `Projects:\n${projects.map((p) => `- ${p.name} (${p.tech.join(", ")}): ${p.description} Code: ${p.github}${p.live ? ` Live: ${p.live}` : ""}`).join("\n")}`,
     `Education (site): ${education.school}, ${education.location}, ${education.dates}. ${education.degree}, ${education.minor}. ${education.description}`,
     `Leadership:\n${timeline(leadership)}`,
     `Links: ${socials.map((s) => `${s.label} ${s.href.replace(/^mailto:/, "")}`).join("; ")}.`,
