@@ -158,6 +158,8 @@ export interface Project {
   description: string;
   tech: string[];
   github: string;
+  /** Optional deployed app or store listing. */
+  live?: string;
 }
 
 export const projects: Project[] = [
@@ -170,20 +172,30 @@ export const projects: Project[] = [
     github: "https://github.com/AhnfLabib/Q.",
   },
   {
-    image: "/assets/nexevent.png",
-    name: "NexEvent",
+    image: "/assets/sylva.png",
+    name: "Sylva Indiana",
     description:
-      "Event management app built with Vue.js and Vuetify. Features secure authentication, task tracking, and expense management with Firebase integration.",
-    tech: ["Vue.js", "Firebase", "Vuetify"],
-    github: "https://github.com/AhnfLabib/NexEvent",
+      "Interactive atlas of Indiana's tree canopy across all 92 counties. Zoom from statewide corridors down to county tree networks and 30×30 m micro-plots, with mycorrhizal nutrient networks and forest-resilience sliders.",
+    tech: ["React", "TypeScript", "D3", "Gemini API", "Vite"],
+    github: "https://github.com/AhnfLabib/sylva-indiana",
+    live: "https://sylva-indiana.ai.studio/",
   },
   {
-    image: "/assets/page-friend.png",
-    name: "Page Friend",
+    image: "/assets/pockets.png",
+    name: "Pockets",
     description:
-      "Modern free open library portal enabling students to browse and request books. Built with Vue.js and Pinia for efficient state management.",
-    tech: ["Vue.js", "Pinia", "API"],
-    github: "https://github.com/AhnfLabib/Page-Friend",
+      "A hand-drawn raccoon who lives in Chrome and takes the tabs you forgot about. He warns you first, lets you keep them, and gives them back if you ask. On the Chrome Web Store.",
+    tech: ["TypeScript", "Chrome Extension", "Playwright", "Vitest"],
+    github: "https://github.com/AhnfLabib/pockets",
+    live: "https://chromewebstore.google.com/detail/pockets-the-tab-stealing/hdieeeidkhiocfjkkjdnaogeecglpiof",
+  },
+  {
+    image: "/assets/sift.png",
+    name: "sift.",
+    description:
+      "A well-kept ledger for your money. Single-user personal-finance PWA that logs expenses from a form, chat, or WhatsApp onto a ruled ledger page, with budgets, bill reminders, and Google Sheets export.",
+    tech: ["Next.js", "Supabase", "Twilio", "Google Sheets API"],
+    github: "https://github.com/AhnfLabib/sift.",
   },
   {
     image: "/assets/Iot.png",
